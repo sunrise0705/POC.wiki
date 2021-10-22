@@ -1,2 +1,2 @@
 Welcome to the POC wiki!
-We will make a good prodcut!
+We will make a good product!
